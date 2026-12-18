@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=R-mme
+GenericName=Daily DSA Goal Reminder
+Comment=Track how many DSA/CP problems you solve today across LeetCode, Codeforces and AtCoder
+Exec=rmme
+Icon=view-task
+Categories=Utility;Education;
+Terminal=false
+StartupNotify=true
